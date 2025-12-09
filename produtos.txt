@@ -1,0 +1,7 @@
+leite;2.5;0
+banana;8.0;145
+chocolate;6.5;50
+TOMATE;4.8;7
+maça;4.0;99
+peito de frango;15.0;4
+morango;5.0;4
